@@ -6,6 +6,6 @@ Metaheuristic behavior platform is a SaaS for continuous evaluating and assessin
 MHBP is scheduling requests to LLM and execute such requests. Collect the answers to prompt and evaluate them.
 
 #####     Decisions which are based on the result of evaluation.
-Base on the result of evaluating and assessing MHBP can create triggers, events, or call API to inform 3rd parties, if quality of tested LLM was degraded.
+Based on the result of evaluating and assessing of API, MHBP can create triggers, events, or call API to inform 3rd parties, if quality of tested LLM was degraded.
 
 [Table of content](table-of-content)
