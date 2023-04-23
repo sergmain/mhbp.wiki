@@ -11,6 +11,9 @@
 - [Authentication of APIs](Authentication-of-APIs)
 - [APIs](APIs)
 
+### E
+- [Evaluations](evaluations)
+
 ### K
 - [Knowledge bases](kbs)
 
