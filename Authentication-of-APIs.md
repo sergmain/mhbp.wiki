@@ -1,3 +1,5 @@
+[To table of content](table-of-content)
+
 For defining an authentication of API you need to use yaml-based descriptor.
 
 For OpenAI
