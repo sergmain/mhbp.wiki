@@ -24,5 +24,5 @@ auth:
     password: '123'
 ```
 
-Full json scheme is here - https://github.com/sergmain/mhbp/blob/main/src/main/resources/schemas/auth-schemas-v1.json
+Full JSON scheme is here - https://github.com/sergmain/mhbp/blob/main/src/main/resources/schemas/auth-schemas-v1.json
 
