@@ -38,4 +38,4 @@ java -jar target/mhbp.jar
 
 1. Re-log in with created account
 
-2. Explore the interface or continue with documentation at https://github.com/sergmain/mhbp/wiki
+2. Explore the interface or continue with documentation at https://github.com/sergmain/mhbp/wiki/Table-of-content
