@@ -15,7 +15,7 @@
 - [Knowledge bases](kbs)
 
 ### L
-- [License](license-copyright)
+- [License](License,-copyright)
 
 ### Q
 - [Quick start](quick-start)
