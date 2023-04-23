@@ -8,8 +8,8 @@
 - [A](#a) B [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) H [I](#i) J K [L](#l) [M](#m) N O [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) U [V](#v) W X Y Z 
 
 ### A
-- [Authentication of APIs](auths)
-- [APIs](apis)
+- [Authentication of APIs](Authentication-of-APIs)
+- [APIs](APIs)
 
 ### K
 - [Knowledge bases](kbs)
