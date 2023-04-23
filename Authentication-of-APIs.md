@@ -10,7 +10,7 @@ auth:
     place: header
     env: OPENAI_API_KEY
 ```
-in this example OPENAI_API_KEY is an environment variable
+> OPENAI_API_KEY is an environment variable
 
 
 For authentication of BASIC-based API
