@@ -1,4 +1,4 @@
-For defining an authentication of API you need to use yaml-based value.
+For defining an authentication of API you need to use yaml-based descriptor.
 
 For OpenAI
 
