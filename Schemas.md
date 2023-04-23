@@ -1,3 +1,5 @@
+[To table of content](table-of-content)
+
 # List of all schemas
 
 ## Table of contents
@@ -5,8 +7,6 @@
 - [Authentication schemas](#authentication-schemas)
 - [API schemas](#api-schemas)
 - [KB schemas](#kb-schemas)
-
-- [to Index](/index)
 
 ## Authentication schemas
 
