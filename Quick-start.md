@@ -10,19 +10,19 @@
 1. Set system environment variable MHBP_HOME to full path of /mhbp-home, i.e. $MHBP_HOME or %MHBP_HOME% depending on your OS
 
 1. Clone git repository:
-```text
-git clone https://github.com/sergmain/mhbp.git
-```
+    ```text
+    git clone https://github.com/sergmain/mhbp.git
+    ```
 
 1. run command:
-```text
-mvnw clean package -f pom.xml -Dmaven.test.skip=true
-```
+    ```text
+    mvnw clean package -f pom.xml -Dmaven.test.skip=true
+    ```
 
-1. run command:
-```text
-java -jar target/mhbp.jar
-```
+1.  run command:
+    ```text
+    java -jar target/mhbp.jar
+    ```
 
 1. Access MHBP at https://amhbp8080.metaheuristic.ai \
    login - q \
@@ -38,4 +38,17 @@ java -jar target/mhbp.jar
 
 1. Re-log in with created account
 
-2. Explore the interface or continue with documentation at https://github.com/sergmain/mhbp/wiki/Table-of-content
+2. Create a new authentication for your API - https://github.com/sergmain/mhbp/wiki/Authentication-of-APIs
+
+1. Create a definition of your API - https://github.com/sergmain/mhbp/wiki/APIs
+    > !!! The value of field /scheme/auth/code must be the same as in your /auth/code authentication definition. 
+
+1. Create a definition of your Knowledge Base - https://github.com/sergmain/mhbp/wiki/Knowledge-Bases
+
+1. In the left panel select 'Evaluation' menu and create a new evaluation by using newly created API and KB
+
+
+
+
+
+
