@@ -1,3 +1,5 @@
+[To table of content](table-of-content)
+
 For defining an API, which will be used as an end-point for LLM, yaml-based descriptor need to be used.
 
 For POST-based API (i.e OpenAI):
