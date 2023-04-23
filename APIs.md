@@ -30,7 +30,7 @@ scheme:
     type: json
     path: $['choices'][0]['message']['content']
 ```
-> !!! The value of field auth/code must be the same as in your auth/code authentication definition. 
+> !!! The value of field /scheme/auth/code must be the same as in your /auth/code authentication definition. 
 
 > In this example field 'text' contains json which will be send as body of POST request. \
 > Response is in json format. Actual value of response is defined with json-path. \
