@@ -1,3 +1,5 @@
+[To table of content](table-of-content)
+
 Knowledge Base is a collection of prompts with expected answers.
 
 Prompts from KB will be used to query API and evaluate quality of LLM based on its answers.
