@@ -34,5 +34,5 @@ kb:
     a: 3
 ```
 
-
+Full JSON scheme is here - https://github.com/sergmain/mhbp/blob/main/src/main/resources/schemas/kb-schemas-v1.json
 
