@@ -2,7 +2,7 @@
 
 ## Table of contents
 
-- [Authentication schemas](#auth-schemas)
+- [Authentication schemas](#authentication-schemas)
 - [API schemas](#api-schemas)
 - [KB schemas](#kb-schemas)
 
