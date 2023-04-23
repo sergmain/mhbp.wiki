@@ -52,5 +52,5 @@ scheme:
 > Response is in plain text, no additional transformation will be done.
 
 
-Full json scheme is here - https://github.com/sergmain/mhbp/blob/main/src/main/resources/schemas/api-schemas-v2.json
+Full JSON scheme is here - https://github.com/sergmain/mhbp/blob/main/src/main/resources/schemas/api-schemas-v2.json
 
