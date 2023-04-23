@@ -1,7 +1,6 @@
 For defining an authentication of API you need to use yaml-based descriptor.
 
 For OpenAI
-
 ```yaml
 version: 1
 auth:
@@ -15,7 +14,6 @@ in this example OPENAI_API_KEY is an environment variable
 
 
 For authentication of BASIC-based API
-
 ```yaml
 version: 1
 auth:
