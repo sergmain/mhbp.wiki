@@ -24,8 +24,9 @@ mvnw clean package -f pom.xml -Dmaven.test.skip=true
 java -jar target/mhbp.jar
 ```
 
-1. Access MHBP at https://amhbp8080.metaheuristic.ai
-   login - q, password - 123
+1. Access MHBP at https://amhbp8080.metaheuristic.ai \
+   login - q \
+   password - 123
 
 1. Press 'Dispatcher' at the top menu.  
 
