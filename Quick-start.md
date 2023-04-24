@@ -47,6 +47,8 @@
 
 1. In the left panel select 'Evaluation' menu and create a new evaluation by using newly created API and KB - https://github.com/sergmain/mhbp/wiki/Evaluations
 
+1. The result of evaluation is shown at 'Sessions'. More info about sessions - https://github.com/sergmain/mhbp/wiki/Sessions
+
 
 
 
