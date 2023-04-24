@@ -32,7 +32,7 @@
 
 2. Press 'Company' button.
 
-3. Create a new company 'My company'  
+3. Create a new company 'My company'   
 
 1. Go to 'Accounts' and create a new account, after creating an account select roles ROLE_MANAGER, ROLE_ADMIN. 
 
@@ -45,7 +45,7 @@
 
 1. Create a definition of your Knowledge Base - https://github.com/sergmain/mhbp/wiki/Knowledge-Bases
 
-1. In the left panel select 'Evaluation' menu and create a new evaluation by using newly created API and KB
+1. In the left panel select 'Evaluation' menu and create a new evaluation by using newly created API and KB - https://github.com/sergmain/mhbp/wiki/Evaluations
 
 
 
