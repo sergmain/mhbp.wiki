@@ -2,8 +2,6 @@
 
 ## Quick start
 
-##### Quick start for evaluating UI only
-
 1. Create a temporary dir for MHBP, i.e. /mhbp-home
    It'll be /mhbp-home in following text.
 
