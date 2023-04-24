@@ -14,4 +14,8 @@ In the list of sessions there are following fields:
   - No error - percent of prompts answer of which is the same as expected
   - Fail - percent of prompts answer of which is different from expected
   - System Error - percent of quests of API ended with system error, i.e. timeout, 50x or 4xx HTTP error codes
+  - Errors - navigate to the list of errors for specific sessions. All types of errors (evaluating and system) will be shown
+  - Delete - delete this session
+
+
 
