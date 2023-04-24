@@ -76,8 +76,8 @@ to encode password the following code can be used:
 `bcrypt.gensalt(rounds = 10, prefix=b"2a")`
 > Source: https://stackoverflow.com/questions/48373718/what-is-the-equivalent-of-java-bcryptpasswordencoder-in-python-cli
 
-#### Java
-```java, Spring Boot
+#### Java, Spring Boot
+```java
 @SpringBootApplication
 public class EncryptPassword implements CommandLineRunner {
 
