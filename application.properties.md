@@ -77,7 +77,7 @@ to encode password the following code can be used:
 > Source: https://stackoverflow.com/questions/48373718/what-is-the-equivalent-of-java-bcryptpasswordencoder-in-python-cli
 
 #### Java
-```java
+```java, Spring Boot
 @SpringBootApplication
 public class EncryptPassword implements CommandLineRunner {
 
