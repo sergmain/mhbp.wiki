@@ -1,13 +1,6 @@
 [To table of content](table-of-content)
+***
 
-## Table of contents
-
-- [application.properties](#application.properties)
-- [Metaheuristic properties](#Metaheuristic properties)
-
-
-
-## application.properties: 
 application.properties file is the main config file.
 For meaning of quick start there is predefined application.properties , located in https://github.com/sergmain/mhbp/blob/main/src/main/resources/application.properties
 
