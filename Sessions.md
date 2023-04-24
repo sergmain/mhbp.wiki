@@ -1,7 +1,5 @@
 [To table of content](table-of-content)
 
-## Sessions
-
 The result of evaluating of API is a session.
 
 In the list of sessions there are following fields:
