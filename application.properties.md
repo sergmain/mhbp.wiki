@@ -9,6 +9,7 @@ To redefine default parameters you need to create a new application.properties f
 Full documentation on how to configure application.properties can be found at -  
 https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html
 
+#### Database
 Properties for defining other datasource (not H2) are: 
 
 ```properties
@@ -53,7 +54,7 @@ spring.datasource.validationQuery = SELECT 1
 The full list of Spring's properties you can find here:
 https://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html
 
-## MHBP properties
+#### MHBP properties
 
 ```properties
 mhbp.cors-allowed-origins=http://localhost:4200, http://localhost:8888, http://localhost:8080, https://amhbp8080.metaheuristic.ai
