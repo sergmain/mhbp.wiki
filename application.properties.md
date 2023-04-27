@@ -9,6 +9,19 @@ To redefine default parameters you need to create a new application.properties f
 Full documentation on how to configure application.properties can be found at -  
 https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html
 
+#### OS environment variables
+The easiest way to change properties is to use OS environment variables.
+
+change property mhbp.home:
+```
+MHBP_HOME=/mhbp_home_refactoring
+```
+
+change property mhbp.threads.queryApi:
+```
+MHBP_THREADS_QUERYAPI=4
+```
+
 #### Database
 Properties for defining other datasource (not H2) are: 
 
