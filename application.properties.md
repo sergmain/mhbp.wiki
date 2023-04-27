@@ -13,14 +13,10 @@ https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-ext
 The easiest way to change properties is to use OS environment variables.
 
 change property mhbp.home:
-```
-MHBP_HOME=/mhbp_home_refactoring
-```
+`MHBP_HOME=/mhbp_home_refactoring`
 
 change property mhbp.threads.queryApi:
-```
-MHBP_THREADS_QUERYAPI=4
-```
+`MHBP_THREADS_QUERYAPI=4`
 
 #### Database
 Properties for defining other datasource (not H2) are: 
