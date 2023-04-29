@@ -41,6 +41,10 @@
 1. Create a definition of your API - https://github.com/sergmain/mhbp/wiki/APIs
     > !!! The value of field /scheme/auth/code must be the same as in your /auth/code authentication definition. 
 
+    > For testing purpose any API end-point can be used. Only one requirement is to use GET or POST based API.
+      MHBP has built-in a stub API for such testing. It can be accessed at http://localhost:8080/rest/v1/provider/simple/stub/question
+
+
 1. Create a definition of your Knowledge Base - https://github.com/sergmain/mhbp/wiki/Knowledge-Bases
 
 1. In the left panel select 'Evaluation' menu and create a new evaluation by using newly created API and KB - https://github.com/sergmain/mhbp/wiki/Evaluations
