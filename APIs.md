@@ -37,8 +37,8 @@ scheme:
 > You can find more info about json-path here - https://goessner.net/articles/JsonPath/
 
 
-For testing purpose any API end-point can be used. Only one requirement is to use GET or POST based API.
 
+For testing purpose any API end-point can be used. Only one requirement is to use GET or POST based API.
 MHBP has built-in a stub API for such testing. It can be accessed at http://localhost:8080/rest/v1/provider/simple/stub/question
 
 For GET-based API:
