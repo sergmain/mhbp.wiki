@@ -4,9 +4,12 @@
 application.properties file is the main config file.
 For meaning of quick start there is predefined application.properties , located in https://github.com/sergmain/mhbp/blob/main/src/main/resources/application.properties
 
-To redefine default parameters you need to create a new application.properties file.
+There are some methods to redefine default parameters:
+  - define OS environment variables
+  - create a new application.properties file
+  - others
 
-Full documentation on how to configure application.properties can be found at -  
+Full documentation on how to configure parameters for application can be found at -  
 https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html
 
 #### OS environment variables
@@ -23,49 +26,36 @@ MHBP_THREADS_QUERYAPI=4
 ```
 
 #### Database
-Properties for defining other datasource (not H2) are: 
+The current supported database are H2 and mysql. MariaDB should work as well.
+We strongly recommend to use mysql/mariadb for real testing, i.e. using OpenAI's 'evals' repository. 
 
-```properties
-# ===============================
-# = DATA SOURCE
-# ===============================
+H2 is being used as default database is working in 'file' mode and can't handle too many promptsCurrently, OpenAI's 'evals' repository contains 300k+ prompts.
 
-# start of postgresql section db @localhost
-#spring.datasource.url=jdbc:postgresql://localhost:5432/mh?user=mh&password=qwe321&sslmode=require
-#spring.datasource.username=mh
-#spring.datasource.password=qwe321
-#spring.datasource.driver-class-name=org.postgresql.Driver
-#spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQL95Dialect
-# end of postgresql section
+To configure Mysql you need to set the following OS environment variables
+- MHBP_DB_URL
+- MHBP_DB_USERNAME
+- MHBP_DB_PASSWORD
 
-# # start of mysql section db @localhost
-spring.datasource.url = jdbc:mysql://localhost:3306/mh?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=CONVERT_TO_NULL&autoReconnect=true&failOverReadOnly=false&maxReconnects=10&useJDBCCompliantTimezoneShift=true&useLegacyDatetimeCode=false&serverTimezone=America/Los_Angeles&sslMode=DISABLED&allowPublicKeyRetrieval=true
-spring.datasource.username = mh
-spring.datasource.password = qwe321
-spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
-spring.jpa.properties.hibernate.dialect = org.hibernate.dialect.MySQL57Dialect
-# end of mysql section
+db url for default installation of Mysql is:
 
-spring.jpa.properties.hibernate.temp.use_jdbc_metadata_defaults = false
-
-spring.datasource.maxActive=100
-spring.datasource.maxIdle=50
-spring.datasource.minIdle=50
-spring.datasource.initialSize=50
-spring.datasource.removeAbandoned=true
-
-spring.jpa.show-sql = false
-
-# Keep the connection alive if idle for a long time (needed in production)
-spring.datasource.testWhileIdle = true
-spring.datasource.validationQuery = SELECT 1
+```text
+jdbc:mysql://localhost:3306/mhbp?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=CONVERT_TO_NULL&autoReconnect=true&failOverReadOnly=false&maxReconnects=10&useJDBCCompliantTimezoneShift=true&useLegacyDatetimeCode=false&serverTimezone=America/Los_Angeles&sslMode=DISABLED&allowPublicKeyRetrieval=true
 ```
+where:
+- localhost - address on which mysql is listening
+- 3306 - port (default value for mysql)
+- mhbp - name of scheme to use 
+
 > - For mysql Connect/J 5.7 the value zeroDateTimeBehavior must be zeroDateTimeBehavior=convertToNull
 > - for version 8.x correct value is zeroDateTimeBehavior=CONVERT_TO_NULL
 
 
-The full list of Spring's properties you can find here:
-https://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html
+To use mysql as a target database profile must be specified in command line:
+
+```text
+java -Dprofile=mysql -jar target/mhbp.jar
+```
+
 
 #### MHBP properties
 
