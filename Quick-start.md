@@ -5,7 +5,7 @@
 ## Prerequisites: 
 #### Java Development Kit (JDK) 17
 
-To run Metaheuristic you have to have jdk 17 \
+To run Metaheuristic you have to have jdk 17 installed \
 Right now, there isn't any known bug which restricts to use certain JDK.
    
 [AdoptiumJDK (AKA OpenJDK) 17](https://adoptium.net/releases.html?variant=openjdk17&jvmVariant=hotspot) \
@@ -21,17 +21,15 @@ java --version
 1. Create a temporary dir for MHBP, i.e. /mhbp-home
    It'll be /mhbp-home in following text.
 
-1. Clone git repository:
+1. Run commands:
     ```text
     git clone https://github.com/sergmain/mhbp.git
     ```
 
-1. run command:
     ```text
     mvnw clean package -f pom.xml -Dmaven.test.skip=true
     ```
 
-1.  run command:
     ```text
     java -jar -Xms1g -Xmx1g -Dfile.encoding=UTF-8 -Dmhbp.home=/mhbp_home target/mhbp.jar
     ```
