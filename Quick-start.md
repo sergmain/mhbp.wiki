@@ -33,7 +33,7 @@ java --version
     ```text
     java -jar -Xms1g -Xmx1g -Dfile.encoding=UTF-8 -Dmhbp.home=/mhbp_home target/mhbp.jar
     ```
-    > -Dmhbp.home=/mhbp_home must point to full path of dir, created in step 1.
+    > **-Dmhbp.home=/mhbp_home** must point to full path of dir, created in step 1.
 
 
 1. Access MHBP at https://amhbp8080.metaheuristic.ai \
