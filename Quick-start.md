@@ -21,8 +21,6 @@ java --version
 1. Create a temporary dir for MHBP, i.e. /mhbp-home
    It'll be /mhbp-home in following text.
 
-1. Set system environment variable MHBP_HOME to full path of /mhbp-home, i.e. $MHBP_HOME or %MHBP_HOME% depending on your OS
-
 1. Clone git repository:
     ```text
     git clone https://github.com/sergmain/mhbp.git
@@ -35,8 +33,10 @@ java --version
 
 1.  run command:
     ```text
-    java -jar target/mhbp.jar
+    java -jar -Xms1g -Xmx1g -Dfile.encoding=UTF-8 -Dmhbp.home=/mhbp_home target/mhbp.jar
     ```
+    > -Dmhbp.home=/mhbp_home must point to full path of dir, created in step 1.
+
 
 1. Access MHBP at https://amhbp8080.metaheuristic.ai \
    login - q \
