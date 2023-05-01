@@ -12,7 +12,7 @@ A pre-compiled UI can be accessed at [https://amhbp8080.metaheuristic.ai](https:
 
 For changing IP address of MHBP which will be used by UI you need to change Angular's environment file at [https://github.com/sergmain/mhbp-angular/blob/main/src/environments/environment.ts](https://github.com/sergmain/mhbp-angular/blob/main/src/environments/environment.ts)
 
-This Angular application is stateless and doesn't require Node.js for running. After compiling javascript files from dist dir can be copied to any HTTP-compatible server.
+This Angular application is stateless and doesn't require Node.js for running. After compiling, JavaScript files from dist directory can be copied to any HTTP-compatible server.
 More info about deployment:
 - https://angular.io/guide/deployment
 - https://stackoverflow.com/questions/51129053/how-to-run-the-dist-folder-on-local-machine-in-angular-6
