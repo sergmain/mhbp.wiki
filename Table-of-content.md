@@ -8,8 +8,9 @@
 - [A](#a) B C [D](#d) [E](#e) F G H I J [K](#k) [L](#l) M N O P [Q](#q) R [S](#s) T [U](#u) V W X Y Z 
 
 ### A
-- [Authentication of APIs](Authentication-of-APIs)
 - [APIs](APIs)
+- [application.properties](application.properties)
+- [Authentication of APIs](Authentication-of-APIs)
 
 ### D
 - [Database](Database)
