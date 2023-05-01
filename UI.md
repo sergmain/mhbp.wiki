@@ -8,6 +8,7 @@ User interface of MHBP is implemented with Angular. Source code for UI can be fo
 For development purpose, a target URL of MHBP, which is being used to connect MHBP back-end, is http://localhost:8080/rest/v1/
 
 A pre-compiled UI can be accessed at [https://amhbp8080.metaheuristic.ai](https://amhbp8080.metaheuristic.ai)
+> this instance of UI is required MHBP to be deployed at localhost and port 8080. This is default values for MHBP.
 
 For changing IP address of MHBP which will be used by UI you need to change Angular's environment file at [https://github.com/sergmain/mhbp-angular/blob/main/src/environments/environment.ts](https://github.com/sergmain/mhbp-angular/blob/main/src/environments/environment.ts)
 
